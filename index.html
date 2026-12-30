@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Moses Eze — sound supervisor, music producer and sound educator. 3rd Space Media — sound and creative production for African media.">
+  <title>Moses Eze — Sound, Music & Stories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090d17;--panel:#111827;--ink:#f4f5f7;--muted:#a5adbd;--blue:#7ca6ff;--line:rgba(255,255,255,.13);--max:1180px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-family:"Cinzel Decorative",serif;font-size:17px;letter-spacing:.08em}.navlinks{display:flex;gap:25px;color:#c6ccda;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+    .navlinks a:hover,.textlink:hover{color:var(--blue)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;padding:85px 0 90px}
+    .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);font-weight:700}
+    h1{font-family:"Cinzel Decorative",serif;font-size:clamp(43px,6vw,78px);line-height:1.12;font-weight:400;letter-spacing:-.04em;margin:22px 0}
+    .lead{font-size:18px;color:#c4cad6;max-width:590px}.sublead{font-size:14px;color:var(--muted);max-width:530px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{padding:13px 19px;border:1px solid var(--line);font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;display:inline-block}
+    .btn.primary{background:#e9eefb;color:#101522;border-color:#e9eefb}.btn:hover{border-color:var(--blue)}
+    .hero-art{height:500px;position:relative;background:linear-gradient(145deg,#25314a,#111827 52%,#080b12);overflow:hidden;border:1px solid var(--line)}
+    .hero-art:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 68% 32%,rgba(124,166,255,.27),transparent 45%),linear-gradient(0deg,rgba(0,0,0,.75),transparent 55%)}
+    .hero-art:after{content:"MOSES EZE";position:absolute;bottom:25px;left:25px;font-family:"Cinzel Decorative",serif;font-size:clamp(22px,3vw,38px);letter-spacing:.08em;color:rgba(255,255,255,.85)}
+    .artnote{position:absolute;top:25px;right:25px;color:#c6d2ea;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+    .section{padding:95px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}
+    h2{font-family:"Cinzel Decorative",serif;font-weight:400;font-size:clamp(28px,4vw,45px);line-height:1.2;margin:10px 0}
+    .intro{color:var(--muted);max-width:470px;font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.tile{min-height:250px;padding:28px;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+    .tile:after{content:"";position:absolute;width:240px;height:240px;border:1px solid rgba(124,166,255,.15);border-radius:50%;right:-100px;bottom:-130px}
+    .tile small{color:var(--blue);letter-spacing:.2em;font-size:10px;text-transform:uppercase}.tile h3{font-family:"Cinzel Decorative",serif;font-weight:400;font-size:25px;margin:12px 0}.tile p{color:var(--muted);font-size:13px;max-width:430px}
+    .split{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.bigquote{font-family:"Cinzel Decorative",serif;font-size:clamp(25px,3.5vw,40px);line-height:1.4;color:#e5eaf5}
+    .bodycopy{color:#b8c0cf;font-size:15px;max-width:650px}.pillrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid var(--line);padding:7px 11px;color:#c6ccda;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+    .company{background:linear-gradient(135deg,#111a2b,#0d1422);padding:54px;border:1px solid rgba(124,166,255,.25);display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .company .brand{font-size:clamp(25px,4vw,43px)}.company p{color:#b8c0cf;font-size:14px}.services{display:grid;grid-template-columns:1fr 1fr;gap:12px}.service{border-top:1px solid var(--line);padding:12px 0;color:#d9deea;font-size:13px}
+    .credits{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.credit{padding:22px;border:1px solid var(--line);min-height:145px}.credit b{display:block;font-family:"Cinzel Decorative",serif;font-weight:400;font-size:18px;margin-bottom:10px}.credit span{font-size:12px;color:var(--muted)}
+    .contact{background:#e9eefb;color:#101522;padding:55px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{max-width:580px}.contact .btn{border-color:#101522}
+    footer{padding:35px 0;color:#8f98aa;font-size:11px;letter-spacing:.08em}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{display:none;position:absolute;top:82px;left:0;right:0;background:#0b1020;padding:20px 24px;flex-direction:column;z-index:5}.navlinks.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding:65px 0;gap:35px}.hero-art{height:340px}.section{padding:70px 0}.sectionhead,.split,.company{grid-template-columns:1fr;display:grid;gap:22px}.grid,.services{grid-template-columns:1fr}.company{padding:28px}.credits{grid-template-columns:1fr}.contact{padding:32px;display:block}.contact .btn{margin-top:18px}}
+  </style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#home">MOSES EZE</a>
+  <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">MENU</button>
+  <nav class="navlinks">
+    <a href="#about">About</a><a href="#music">Music</a><a href="#sound">Sound & Film</a><a href="#education">Education</a><a href="#studio">3rd Space</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Sound · Music · Stories</div>
+      <h1>Crafting sound.<br>Shaping stories.</h1>
+      <p class="lead">I’m Moses Eze — Sound Supervisor, Music Producer and Sound Educator.</p>
+      <p class="sublead">My life’s work is to elevate African media through world-class sound, and raise the next generation of sound professionals.</p>
+      <div class="actions"><a class="btn primary" href="#sound">Explore my work</a><a class="btn" href="#contact">Start a conversation</a></div>
+    </div>
+    <div class="hero-art"><span class="artnote">Independent creative practice · Lagos / Worldwide</span></div>
+  </section>
+
+  <section class="section" id="about"><div class="wrap split">
+    <div><div class="eyebrow">The person behind the work</div><h2>About Moses</h2></div>
+    <div><div class="bigquote">“There are no rules in the creative space, there are only standards.”</div>
+      <p class="bodycopy">Moses Eze is a sound professional, music producer and educator working across music, film and creative media. His practice brings together technical precision, storytelling and a deep commitment to building a stronger sound culture for African media.</p>
+      <p class="bodycopy">From music production and mixing to film sound supervision and education, the focus remains the same: get it right at the start, and serve the story.</p>
+      <div class="pillrow"><span class="pill">Sound Supervisor</span><span class="pill">Music Producer</span><span class="pill">Mixing Engineer</span><span class="pill">Sound Educator</span></div>
+    </div>
+  </div></section>
+
+  <section class="section" id="music"><div class="wrap">
+    <div class="sectionhead"><div><div class="eyebrow">The artist</div><h2>Music</h2></div><p class="intro">Songs shaped by faith, culture and the beauty of African musical expression. Explore releases, performances and the stories behind the music.</p></div>
+    <div class="grid">
+      <article class="tile"><div><small>Discography</small><h3>Music & Releases</h3><p>Original songs, collaborations and foundational Christian music.</p></div><a class="textlink" href="https://open.spotify.com/artist/4S4H6Q2AjmqM9tEleFRbMm" target="_blank" rel="noreferrer">Listen on Spotify ↗</a></article>
+      <article class="tile"><div><small>Visuals & performance</small><h3>Watch & Experience</h3><p>Music videos, live sessions and performance moments.</p></div><a class="textlink" href="https://www.youtube.com/" target="_blank" rel="noreferrer">Explore video channel ↗</a></article>
+    </div>
+  </div></section>
+
+  <section class="section" id="sound"><div class="wrap">
+    <div class="sectionhead"><div><div class="eyebrow">The craft</div><h2>Sound & Film</h2></div><p class="intro">Sound is not decoration. It is storytelling. From the first location recording to the final mix, every detail serves the picture.</p></div>
+    <div class="grid">
+      <article class="tile"><div><small>Film & television</small><h3>Post-production</h3><p>Dialogue editing, ADR, Foley, ambience, sound effects, music editing and final mix.</p></div><span class="pill">Film · TV · Animation</span></article>
+      <article class="tile"><div><small>Music production</small><h3>Recording & Mixing</h3><p>Production, recording, mixing and mastering for artists and creative teams.</p></div><span class="pill">Music · Audio</span></article>
+    </div>
+  </div></section>
+
+  <section class="section" id="education"><div class="wrap split">
+    <div><div class="eyebrow">Passing the knowledge forward</div><h2>Education</h2></div>
+    <div><p class="bigquote">Get it right at the start.</p><p class="bodycopy">Practical sound education for the next generation of producers, engineers and media professionals. Training is rooted in real-world workflows, critical listening and professional standards.</p><div class="pillrow"><span class="pill">Music Production</span><span class="pill">Mixing & Mastering</span><span class="pill">Film Sound</span><span class="pill">Audio Repair</span></div></div>
+  </div></section>
+
+  <section class="section" id="studio"><div class="wrap">
+    <div class="company">
+      <div><div class="eyebrow">The creative company</div><div class="brand">3RD SPACE<br>MEDIA</div><p>Sound is where the story finds its atmosphere.</p><p>3rd Space Media is a creative production company focused on elevating music, film and media through thoughtful sound and production.</p><a class="btn" href="#contact">Work with 3rd Space</a></div>
+      <div><div class="eyebrow">What we do</div><div class="services"><div class="service">Music Production</div><div class="service">Film & TV Sound</div><div class="service">Dialogue Editing</div><div class="service">ADR & Foley</div><div class="service">Sound Design</div><div class="service">Mixing & Mastering</div><div class="service">Podcasts & Audiobooks</div><div class="service">Audio for Animation</div></div></div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sectionhead"><div><div class="eyebrow">Selected experience</div><h2>Selected credits</h2></div><p class="intro">A growing selection of work across film, television and music. Project-specific credits and collaborators will be added as the portfolio is curated.</p></div>
+    <div class="credits">
+      <div class="credit"><b>Things We Don’t Say</b><span>Film · Sound post-production</span></div>
+      <div class="credit"><b>The Delivery Men</b><span>Series · Dialogue, ADR, Foley, sound design and final mix</span></div>
+      <div class="credit"><b>Imole</b><span>Film · Stereo mix</span></div>
+    </div>
+  </div></section>
+
+  <section class="wrap" id="contact" style="padding:55px 0 75px">
+    <div class="contact"><div><div class="eyebrow" style="color:#425f9a">Enquiries & collaborations</div><h2>Let’s make something that matters.</h2><p>For music, film, production, training and creative partnerships.</p></div><a class="btn" href="https://www.instagram.com/themoseze/" target="_blank" rel="noreferrer">Contact Moses ↗</a></div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> MOSES EZE / 3RD SPACE MEDIA</span><span><a href="https://www.instagram.com/themoseze/" target="_blank" rel="noreferrer">INSTAGRAM</a> · <a href="https://www.linkedin.com/in/moses-eze-227446238/" target="_blank" rel="noreferrer">LINKEDIN</a> · <a href="https://www.imdb.com/name/nm15127972/" target="_blank" rel="noreferrer">IMDb</a></span><span>GET IT RIGHT AT THE START.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
