@@ -36,7 +36,7 @@
     .bodycopy{color:#b8c0cf;font-size:15px;max-width:650px}.pillrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid var(--line);padding:7px 11px;color:#c6ccda;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
     .company{background:linear-gradient(135deg,#111a2b,#0d1422);padding:54px;border:1px solid rgba(124,166,255,.25);display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
     .company .brand{font-size:clamp(25px,4vw,43px)}.company p{color:#b8c0cf;font-size:14px}.services{display:grid;grid-template-columns:1fr 1fr;gap:12px}.service{border-top:1px solid var(--line);padding:12px 0;color:#d9deea;font-size:13px}
-    .credits{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.credit{padding:22px;border:1px solid var(--line);min-height:145px}.credit b{display:block;font-family:"Cinzel Decorative",serif;font-weight:400;font-size:18px;margin-bottom:10px}.credit span{font-size:12px;color:var(--muted)}
+    .credits{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.credit{padding:22px;border:1px solid var(--line);min-height:165px;display:flex;flex-direction:column;justify-content:flex-start;gap:8px;transition:border-color .2s,background .2s}.credit:hover{border-color:var(--blue);background:#151f32}.credit b{display:block;font-family:"Cinzel Decorative",serif;font-weight:400;font-size:18px;margin-bottom:3px}.credit span{font-size:12px;color:var(--muted)}.credit .credit-link{margin-top:auto;padding-top:12px;color:var(--blue);font-size:10px;letter-spacing:.12em;text-transform:uppercase}.credits-more{display:flex;justify-content:center;margin-top:28px}
     .contact{background:#e9eefb;color:#101522;padding:55px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{max-width:580px}.contact .btn{border-color:#101522}
     footer{padding:35px 0;color:#8f98aa;font-size:11px;letter-spacing:.08em}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     @media(max-width:760px){.navlinks{display:none;position:absolute;top:82px;left:0;right:0;background:#0b1020;padding:20px 24px;flex-direction:column;z-index:5}.navlinks.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding:65px 0;gap:35px}.hero-art{height:340px}.section{padding:70px 0}.sectionhead,.split,.company{grid-template-columns:1fr;display:grid;gap:22px}.grid,.services{grid-template-columns:1fr}.company{padding:28px}.credits{grid-template-columns:1fr}.contact{padding:32px;display:block}.contact .btn{margin-top:18px}}
@@ -102,10 +102,14 @@
   <section class="section"><div class="wrap">
     <div class="sectionhead"><div><div class="eyebrow">Selected experience</div><h2>Selected credits</h2></div><p class="intro">A growing selection of work across film, television and music. Project-specific credits and collaborators will be added as the portfolio is curated.</p></div>
     <div class="credits">
-      <div class="credit"><b>Things We Don’t Say</b><span>Film · Sound post-production</span></div>
-      <div class="credit"><b>The Delivery Men</b><span>Series · Dialogue, ADR, Foley, sound design and final mix</span></div>
-      <div class="credit"><b>Imole</b><span>Film · Stereo mix</span></div>
+      <a class="credit" href="https://www.instagram.com/reels/DhNj0J5Th0Z/" target="_blank" rel="noreferrer" aria-label="Watch Things We Don’t Say on Instagram"><b>Things We Don’t Say</b><span>Film · Sound post-production</span><span class="credit-link">Watch project ↗</span></a>
+      <a class="credit" href="https://youtu.be/GguS995RtA8" target="_blank" rel="noreferrer" aria-label="Watch The Delivery Men"><b>The Delivery Men</b><span>Series · Dialogue, ADR, Foley, sound design and final mix</span><span class="credit-link">Watch project ↗</span></a>
+      <a class="credit" href="https://www.youtube.com/watch?v=2tALipXVeQE" target="_blank" rel="noreferrer" aria-label="Watch Imole"><b>Imole</b><span>Film · Stereo mix</span><span class="credit-link">Watch project ↗</span></a>
+      <a class="credit" href="https://youtu.be/1-kTjrt4wQs" target="_blank" rel="noreferrer" aria-label="Watch Africa Magic Ident"><b>Africa Magic Ident</b><span>Broadcast · Sound</span><span class="credit-link">Watch project ↗</span></a>
+      <a class="credit" href="https://youtu.be/bM0zRXgYslc" target="_blank" rel="noreferrer" aria-label="Watch music mixing sample"><b>Music Mixing</b><span>Music · Mixing</span><span class="credit-link">Watch sample ↗</span></a>
+      <a class="credit" href="https://youtu.be/ftgbzlG7Z-w" target="_blank" rel="noreferrer" aria-label="Watch TV commercial"><b>TV Commercial</b><span>Commercial · Sound</span><span class="credit-link">Watch project ↗</span></a>
     </div>
+    <div class="credits-more"><a class="btn" href="https://vimeo.com/3rdspacemediia" target="_blank" rel="noreferrer">Explore more work on Vimeo ↗</a></div>
   </div></section>
 
   <section class="wrap" id="contact" style="padding:55px 0 75px">
