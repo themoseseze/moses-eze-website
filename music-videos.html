@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090d17">
 <meta name="description" content="Official music videos and live performances by Moses Eze.">
+<link rel="icon" type="image/png" href="assets/Favicon.png"><link rel="apple-touch-icon" href="assets/Favicon.png">
 <title>Music Videos — Moses Eze</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#090d17;--panel:#111827;--ink:#f4f5f7;--muted:#a5adbd;--blue:#7ca6ff;--line:rgba(255,255,255,.13);--max:1180px}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-family:"Cinzel Decorative",serif;font-size:17px;letter-spacing:.08em}.back{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c6ccda}.back:hover,.more:hover{color:var(--blue)}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-family:"Cinzel Decorative",serif;font-size:17px;letter-spacing:.08em}.brand-logo{display:block;width:148px;max-height:48px;object-fit:contain;object-position:left center}.brand:has(.brand-logo){display:flex;align-items:center}.back{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c6ccda}.back:hover,.more:hover{color:var(--blue)}
 .hero{padding:92px 0 48px}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);font-weight:700}h1{font-family:"Cinzel Decorative",serif;font-size:clamp(38px,6vw,68px);font-weight:400;line-height:1.15;margin:18px 0}.intro{color:var(--muted);max-width:600px;font-size:15px}
 .videos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:25px 0 85px}.video{display:block;border:1px solid var(--line);background:var(--panel);transition:transform .25s,border-color .25s;overflow:hidden}.video:hover{transform:translateY(-4px);border-color:var(--blue)}.thumb{position:relative;aspect-ratio:16/9;background:#151f32;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.video:hover img{transform:scale(1.04)}.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:38px;border-radius:11px;background:rgba(5,8,14,.82);display:grid;place-items:center;color:white;font-size:17px}.details{padding:19px 20px 21px}.details h2{font-family:"Cinzel Decorative",serif;font-size:18px;font-weight:400;line-height:1.35;margin:0 0 7px}.details span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
 .morewrap{border-top:1px solid var(--line);padding:42px 0 70px;display:flex;justify-content:space-between;align-items:center;gap:25px}.morewrap p{color:var(--muted);font-size:14px;margin:5px 0}.more{border:1px solid var(--line);padding:13px 18px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
@@ -35,7 +36,7 @@ ml('account', '2895953');
 <!-- End MailerLite Universal -->
 </head>
 <body>
-<header class="wrap"><a class="brand" href="index.html">MOSES EZE</a><a class="back" href="index.html#music">← Back to homepage</a></header>
+<header class="wrap"><a class="brand" href="index.html" aria-label="Moses Eze home"><img class="brand-logo" src="assets/LOGO.jpeg" alt="Moses Eze"></a><a class="back" href="gallery.html">Gallery</a><a class="back" href="index.html">← Back to homepage</a></header>
 <main class="wrap">
 <section class="hero"><div class="eyebrow">The artist · Official visuals</div><h1>Music Videos</h1><p class="intro">Official music videos and live performances by Moses Eze. Songs of faith, hope and the journey of walking with God.</p></section>
 <section class="videos" aria-label="Official music videos">
@@ -57,9 +58,7 @@ ml('account', '2895953');
     <div class="mailing-list-eyebrow">Stay connected</div>
     <h2 class="mailing-list-title" id="mailing-list-title">STAY IN THE LOOP</h2>
     <p class="mailing-list-copy">Music, stories, creative work and everything happening in the world of Moses Eze. Subscribe to receive updates directly from me.</p>
-    <div class="mailing-list-form">
-      <div class="ml-embedded" data-form="Isv3CJ"></div>
-    </div>
+    <div class="mailing-list-form"><div class="ml-embedded" data-form="Isv3CJ"></div></div>
   </div>
 </section>
 <footer><div class="wrap foot"><span>© <span id="year"></span> MOSES EZE</span><span>GET IT RIGHT AT THE START.</span></div></footer>
