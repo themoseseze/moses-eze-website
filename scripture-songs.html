@@ -1,36 +1,74 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d17">
-<meta name="description" content="Explore Moses Eze's music releases."><title>Scripture Songs — Moses Eze</title>
+<meta name="description" content="Explore Moses Eze's music releases."><link rel="icon" type="image/png" href="assets/Favicon.png"><link rel="apple-touch-icon" href="assets/Favicon.png">
+<title>Scripture Songs — Moses Eze</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#090d17;--panel:#111827;--ink:#f4f5f7;--muted:#a5adbd;--blue:#7ca6ff;--line:rgba(255,255,255,.13);--max:1180px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-family:"Cinzel Decorative",serif;font-size:17px;letter-spacing:.08em}.back{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c6ccda}.back:hover{color:var(--blue)}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-family:"Cinzel Decorative",serif;font-size:17px;letter-spacing:.08em}.brand-logo{display:block;width:148px;max-height:48px;object-fit:contain;object-position:left center}.brand:has(.brand-logo){display:flex;align-items:center}.back{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c6ccda}.back:hover{color:var(--blue)}
 .hero{padding:82px 0 48px}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);font-weight:700}h1{font-family:"Cinzel Decorative",serif;font-size:clamp(38px,6vw,68px);font-weight:400;line-height:1.15;margin:18px 0}.intro{color:var(--muted);max-width:700px;font-size:15px}
 .section{padding:45px 0 65px;border-top:1px solid var(--line)}.section h2{font-family:"Cinzel Decorative",serif;font-size:clamp(25px,4vw,36px);font-weight:400;margin:6px 0 22px}
 .song-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.song{background:var(--panel);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:border-color .2s,transform .2s}.song:hover{border-color:rgba(124,166,255,.65);transform:translateY(-2px)}
 .song-top{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:18px}.art{width:150px;aspect-ratio:1;background:linear-gradient(145deg,#243451,#111827);overflow:hidden;display:grid;place-items:center;text-align:center;padding:12px;font-family:"Cinzel Decorative",serif;color:#dce5f8;font-size:14px}.art img{width:100%;height:100%;object-fit:cover;display:block}.song-copy{min-width:0;align-self:center}.song-copy h3{font-family:"Cinzel Decorative",serif;font-size:clamp(17px,2vw,22px);line-height:1.35;font-weight:400;margin:3px 0 7px}.year{font-size:10px;color:var(--blue);letter-spacing:.15em;text-transform:uppercase}.song-copy p{color:#b9c2d1;font-size:12px;margin:9px 0 0}.genre{padding:0 18px 14px;color:#8996aa;font-size:11px}.platforms{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:13px 18px 17px;margin-top:auto;border-top:1px solid rgba(255,255,255,.07)}.platforms a{width:35px;height:35px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:#dce5f8}.platforms a:hover{border-color:var(--blue);color:var(--blue)}.platforms svg{width:17px;height:17px;fill:currentColor}.platforms a[title="Audiomack"]{color:#ffa200}
 footer{padding:35px 0;color:#8f98aa;font-size:11px;letter-spacing:.08em;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:760px){.hero{padding:60px 0 35px}.song-grid{grid-template-columns:1fr}.song-top{grid-template-columns:112px 1fr;gap:14px;padding:14px}.art{width:112px}.section{padding:35px 0 50px}}
-</style></head><body><header class="wrap"><a class="brand" href="index.html">MOSES EZE</a><a class="back" href="index.html#music">← Back to music</a></header>
+.platforms a[title="Spotify"],.platforms a[aria-label="Listen on Spotify"],.platforms a[aria-label="Spotify"]{color:#1DB954}.platforms a[title="Apple Music"],.platforms a[aria-label="Listen on Apple Music"],.platforms a[aria-label="Apple Music"]{color:#FA243C}.platforms a[title="YouTube Music"],.platforms a[aria-label="Listen on YouTube Music"],.platforms a[aria-label="YouTube Music"]{color:#FF0033}.platforms a[title="Audiomack"],.platforms a[aria-label="Listen on Audiomack"],.platforms a[aria-label="Audiomack"]{color:#FFA200}.platforms a[title="Boomplay"],.platforms a[aria-label="Listen on Boomplay"],.platforms a[aria-label="Boomplay"]{color:#F5C400}.platforms a[title="SoundCloud"],.platforms a[aria-label="Listen on SoundCloud"],.platforms a[aria-label="SoundCloud"]{color:#FF5500}.platforms a:hover{filter:brightness(1.18);border-color:currentColor}
+</style><style>
+.mailing-list-section{padding:clamp(3.5rem,7vw,6rem) 1.5rem;background:linear-gradient(135deg,rgba(16,35,67,.96),rgba(8,17,34,.98));border-top:1px solid rgba(100,160,255,.18);border-bottom:1px solid rgba(100,160,255,.18)}
+.mailing-list-inner{width:min(100%,760px);margin:0 auto;text-align:center}
+.mailing-list-eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#78aefb;margin-bottom:1rem}
+.mailing-list-title{font-family:'Cinzel Decorative',Georgia,serif;font-size:clamp(1.55rem,4vw,2.35rem);line-height:1.25;color:#fff;margin:0 0 1rem}
+.mailing-list-copy{max-width:590px;margin:0 auto 2rem;color:rgba(255,255,255,.76);line-height:1.8}
+.mailing-list-form{max-width:620px;margin:0 auto;text-align:left}
+</style>
+<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+.push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2895953');
+</script>
+<!-- End MailerLite Universal -->
+</head><body><header class="wrap"><a class="brand" href="index.html" aria-label="Moses Eze home"><img class="brand-logo" src="assets/LOGO.jpeg" alt="Moses Eze"></a><a class="back" href="gallery.html">Gallery</a><a class="back" href="index.html#music">← Back to music</a></header>
 <main><section class="wrap hero"><div class="eyebrow">Foundational Christian Music</div><h1>Scripture Songs</h1><p class="intro">Songs built around the Word of God, setting Scripture to music and helping listeners remember, meditate on and live out biblical truth.</p></section><section class="section"><div class="wrap"><div class="eyebrow">Scripture-based release</div><h2>Genesis 1</h2><div class="song-grid"><article class="song"><div class="song-top"><div class="art">Genesis 1</div><div class="song-copy"><h3>Genesis 1</h3><p>A song that walks chronologically through the creation account in Genesis 1.</p></div></div><div class="genre">Alternative / Alt-Pop / Gospel / Inspirational</div><div class="platforms"><a href="https://open.spotify.com/album/2CeZj2CBlMiVhZXAEcUPPP" target="_blank" rel="noopener noreferrer" title="Spotify" aria-label="Listen on Spotify"><svg viewBox='0 0 24 24'><path d='M12 1.8A10.2 10.2 0 1 0 12 22.2 10.2 10.2 0 0 0 12 1.8Zm4.7 14.7a.8.8 0 0 1-1.1.3c-2.9-1.8-6.6-2.2-10.9-1.2a.8.8 0 1 1-.4-1.5c4.7-1.1 8.8-.6 12.1 1.4.4.2.5.7.3 1Zm1.1-2.7a1 1 0 0 1-1.3.3c-3.3-2-8.3-2.6-12.2-1.4a1 1 0 1 1-.6-1.8c4.5-1.4 10-.7 13.8 1.7.5.2.6.8.3 1.2Zm.1-2.8c-4-2.4-10.7-2.6-14.5-1.4a1.2 1.2 0 1 1-.7-2.3c4.4-1.3 11.7-1 16.3 1.7a1.2 1.2 0 0 1-1.1 2Z'/></svg></a><a href="https://music.apple.com/ng/album/genesis-1-let-there-be-light-single/6770920322" target="_blank" rel="noopener noreferrer" title="Apple Music" aria-label="Listen on Apple Music"><svg viewBox='0 0 24 24'><path d='M16.7 2.2c-.9.1-2 .7-2.6 1.4-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.6-1.3.6-.7 1-1.7.9-2.8ZM20.2 16.8c-.5 1.1-.8 1.6-1.4 2.6-.9 1.3-2.1 2.9-3.6 2.9-1.3 0-1.7-.8-3.5-.8s-2.2.8-3.5.8c-1.5 0-2.7-1.5-3.6-2.8-2.5-3.6-2.8-7.9-1.2-10.1 1.1-1.6 2.8-2.5 4.4-2.5 1.4 0 2.3.8 3.5.8 1.1 0 1.8-.8 3.5-.8 1.4 0 2.9.8 4 2.1-3.5 1.9-2.9 6.9 1.4 7.8Z'/></svg></a><a href="https://music.youtube.com/playlist?list=OLAK5uy_myHeYxOixxxuu4c_xI6kc3WF3VaO24y2g&si=lxTXEp3E-WBnjuKr&drli=1" target="_blank" rel="noopener noreferrer" title="YouTube Music" aria-label="Listen on YouTube Music"><svg viewBox='0 0 24 24'><path d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-2 14V8l6 4-6 4Z'/></svg></a><a href="https://audiomack.com/themoseseze/song/genesis-1-let-there-be-light" target="_blank" rel="noopener noreferrer" title="Audiomack" aria-label="Listen on Audiomack"><svg viewBox="0 0 24 24" role="img" aria-label="Audiomack"><path d="M.331 11.378s.5418-.089.765.1439c.2234.2332.077.7156-.2195.7237-.2965.01-.5703.063-.765-.1439-.1946-.2066-.1424-.6218.2195-.7237m5.881 3.2925c-.0522.01-.1075-.018-.164-.059-.3884-.5413-.5287-2.3923-.707-2.5025-.185-.1144-.8545 1.0255-2.1862.903-.5569-.051-1.1236-.4121-1.4573-.662.031-.4206.0364-1.4027.8659-1.0833.5038.1939 1.3667.7266 2.1245-.23.8378-1.0579 1.2999-.7506 1.577-.5206.277.23.0925 1.4259.5058 1.0916.4133-.3343 2.082-2.4103 2.082-2.4103s1.292-1.303 1.4898.067c.1979 1.3698 1.0403 2.8877 1.2635 2.8445.2234-.043 2.8223-5.3253 3.1945-5.666.3722-.3409 1.6252-.2961 1.5657.5781-.0596.8742-.1871 6.308-.1871 6.308s-.147 1.5311.0924.7128c.0992-.3392.206-.6453.3392-1.0024.6414-2.0534 1.734-5.5613 2.2784-7.3688.1252-.4325.233-.8037.3166-1.0891.036-.124.069-.234.0973-.3305.0455-.153.0763-.2546.0858-.2813.0243-.068.0925-.1192.1884-.157.096-.061.1995-.064.3165-.067.302-.027.6907.012 1.0401.1119.1018 0 .2125.037.3172.1118.0219.015.0573.045.0983.095.1952.2863.315.814.1948 1.7498-.2996 2.3354-.5316 7.1397-.5316 7.1397s-.0461.2298.4353-.782c.0167-.035.0383-.066.058-.098.026-.017.0552-.042.0913-.085.2974-.3546 1.0968-.5629 1.6512-.5586.2336.028.4293.087.5462.1609.2188.333.0897 1.562.0897 1.562-.461.043-1.3403.2908-1.6519.3366-.311.046-.7852 2.0699-1.4433 1.8629-.658-.2069-2.1246-1.1268-2.1246-1.2533 0-.1102.115-1.4546.1453-1.8016.0022-.024.004-.046.0058-.068.0213-.2733.0023-.3927-.1239-.1199-.1086.2346-.581 1.7359-1.1078 3.3709-.0556.1429-1.0511 3.1558-1.1818 3.5231-.156.4261-.287.7523-.3776.921-.1378.1867-.3234.3036-.5826.2252-.6465-.1954-1.4654-1.0889-1.473-1.3106-.0155-1.2503.0608-7.973-.2423-7.4127-.311.5744-2.73 4.5608-2.73 4.5608-.0405.01-.0705.01-.1062.01-.171-.019-.4366-.074-.51-.2384-.004-.01-.0094-.018-.0129-.028-.0035-.01-.0075-.022-.0135-.04-.0329-.1097-.0463-.2289-.0753-.3265-.1082-.3652-.2813-.8886-.463-1.421-.2784-.9079-.5654-1.8366-.6127-1.9391-.0923-.2007-.2268-.116-.3475-.0002-.54.458-1.6868 2.4793-2.7225 2.5898"/></svg></a></div></article></div></div></section></main>
+<section class="mailing-list-section" aria-labelledby="mailing-list-title">
+  <div class="mailing-list-inner">
+    <div class="mailing-list-eyebrow">Stay connected</div>
+    <h2 class="mailing-list-title" id="mailing-list-title">STAY IN THE LOOP</h2>
+    <p class="mailing-list-copy">Music, stories, creative work and everything happening in the world of Moses Eze. Subscribe to receive updates directly from me.</p>
+    <div class="mailing-list-form">
+      <div class="ml-embedded" data-form="Isv3CJ"></div>
+    </div>
+  </div>
+</section>
 <footer><div class="wrap foot"><span>© <span id="year"></span> MOSES EZE</span><span>GET IT RIGHT AT THE START.</span></div></footer><script>
 const platformOrder=['Spotify','Apple Music','YouTube Music','Audiomack','Boomplay','SoundCloud'];
 const audiomackSvg='<svg viewBox="0 0 24 24" role="img" aria-label="Audiomack"><path d="M.331 11.378s.5418-.089.765.1439c.2234.2332.077.7156-.2195.7237-.2965.01-.5703.063-.765-.1439-.1946-.2066-.1424-.6218.2195-.7237m5.881 3.2925c-.0522.01-.1075-.018-.164-.059-.3884-.5413-.5287-2.3923-.707-2.5025-.185-.1144-.8545 1.0255-2.1862.903-.5569-.051-1.1236-.4121-1.4573-.662.031-.4206.0364-1.4027.8659-1.0833.5038.1939 1.3667.7266 2.1245-.23.8378-1.0579 1.2999-.7506 1.577-.5206.277.23.0925 1.4259.5058 1.0916.4133-.3343 2.082-2.4103 2.082-2.4103s1.292-1.303 1.4898.067c.1979 1.3698 1.0403 2.8877 1.2635 2.8445.2234-.043 2.8223-5.3253 3.1945-5.666.3722-.3409 1.6252-.2961 1.5657.5781-.0596.8742-.1871 6.308-.1871 6.308s-.147 1.5311.0924.7128c.0992-.3392.206-.6453.3392-1.0024.6414-2.0534 1.734-5.5613 2.2784-7.3688.1252-.4325.233-.8037.3166-1.0891.036-.124.069-.234.0973-.3305.0455-.153.0763-.2546.0858-.2813.0243-.068.0925-.1192.1884-.157.096-.061.1995-.064.3165-.067.302-.027.6907.012 1.0401.1119.1018 0 .2125.037.3172.1118.0219.015.0573.045.0983.095.1952.2863.315.814.1948 1.7498-.2996 2.3354-.5316 7.1397-.5316 7.1397s-.0461.2298.4353-.782c.0167-.035.0383-.066.058-.098.026-.017.0552-.042.0913-.085.2974-.3546 1.0968-.5629 1.6512-.5586.2336.028.4293.087.5462.1609.2188.333.0897 1.562.0897 1.562-.461.043-1.3403.2908-1.6519.3366-.311.046-.7852 2.0699-1.4433 1.8629-.658-.2069-2.1246-1.1268-2.1246-1.2533 0-.1102.115-1.4546.1453-1.8016.0022-.024.004-.046.0058-.068.0213-.2733.0023-.3927-.1239-.1199-.1086.2346-.581 1.7359-1.1078 3.3709-.0556.1429-1.0511 3.1558-1.1818 3.5231-.156.4261-.287.7523-.3776.921-.1378.1867-.3234.3036-.5826.2252-.6465-.1954-1.4654-1.0889-1.473-1.3106-.0155-1.2503.0608-7.973-.2423-7.4127-.311.5744-2.73 4.5608-2.73 4.5608-.0405.01-.0705.01-.1062.01-.171-.019-.4366-.074-.51-.2384-.004-.01-.0094-.018-.0129-.028-.0035-.01-.0075-.022-.0135-.04-.0329-.1097-.0463-.2289-.0753-.3265-.1082-.3652-.2813-.8886-.463-1.421-.2784-.9079-.5654-1.8366-.6127-1.9391-.0923-.2007-.2268-.116-.3475-.0002-.54.458-1.6868 2.4793-2.7225 2.5898"/></svg>';
-function loadAppleArtwork(url,box){
- const match=url.match(/(?:\/|id=)(\d{8,})(?:[/?&]|$)/);
- if(!match)return;
- fetch('https://itunes.apple.com/lookup?id='+match[1]).then(r=>r.ok?r.json():null).then(data=>{
-  const artwork=data?.results?.find(item=>item.artworkUrl100)?.artworkUrl100;
-  if(artwork){const img=document.createElement('img');img.src=artwork.replace(/\d+x\d+bb\./,'600x600bb.');img.alt='Apple Music artwork';img.loading='lazy';img.referrerPolicy='no-referrer';box.replaceChildren(img)}
- }).catch(()=>{});
+async function findReleaseArtwork(card){
+ const links=[...card.querySelectorAll('.platforms a')];
+ const spotify=links.find(a=>(a.title||'').toLowerCase()==='spotify');
+ const apple=links.find(a=>(a.title||'').toLowerCase()==='apple music');
+ const youtube=links.find(a=>(a.title||'').toLowerCase()==='youtube music');
+ // Prefer Spotify artwork, then Apple Music, then a YouTube video thumbnail.
+ if(spotify){
+  try{const r=await fetch('https://open.spotify.com/oembed?url='+encodeURIComponent(spotify.href));if(r.ok){const d=await r.json();if(d.thumbnail_url)return d.thumbnail_url}}catch(e){}
+ }
+ if(apple){
+  const id=apple.href.match(/(?:\/|id=)(\d{8,})(?:[/?&]|$)/);
+  if(id){try{const r=await fetch('https://itunes.apple.com/lookup?id='+id[1]);if(r.ok){const d=await r.json();const u=d.results?.find(x=>x.artworkUrl100)?.artworkUrl100;if(u)return u.replace(/\d+x\d+bb\./,'600x600bb.')}}catch(e){}}
+ }
+ if(youtube){
+  const id=new URL(youtube.href).searchParams.get('v');
+  if(id)return 'https://img.youtube.com/vi/'+id+'/hqdefault.jpg';
+ }
+ return '';
 }
-document.querySelectorAll('article.song').forEach(card=>{
- const art=card.querySelector('.art');
- if(!art)return;
- const spotify=card.querySelector('.platforms a[title="Spotify"],.platforms a[aria-label="Listen on Spotify"]');
- const apple=card.querySelector('.platforms a[title="Apple Music"],.platforms a[aria-label="Listen on Apple Music"]');
- if(!spotify&&apple){art.dataset.apple=apple.href;loadAppleArtwork(apple.href,art)}
+document.querySelectorAll('article.song').forEach(async card=>{
+ const art=card.querySelector('.art');if(!art)return;
+ const url=await findReleaseArtwork(card);
+ if(url){const img=document.createElement('img');img.src=url;img.alt=(card.querySelector('h3')?.textContent||'Music')+' release artwork';img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>img.remove();art.replaceChildren(img)}
 });
 document.querySelectorAll('.platforms').forEach(row=>{
  const links=[...row.querySelectorAll('a')];

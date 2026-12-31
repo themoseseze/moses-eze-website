@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090d17">
   <meta name="description" content="Contact Moses Eze for music, film sound, education, speaking and creative partnerships. Contact 3rd Space Media for production enquiries.">
-  <title>Contact — Moses Eze</title>
+  <link rel="icon" type="image/png" href="assets/Favicon.png"><link rel="apple-touch-icon" href="assets/Favicon.png">
+<title>Contact — Moses Eze</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,7 +15,7 @@
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
     a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
     header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-    .brand{font-family:"Cinzel Decorative",serif;font-size:17px;letter-spacing:.08em}.back{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c6ccda}.back:hover,.contactlink:hover{color:var(--blue)}
+    .brand{font-family:"Cinzel Decorative",serif;font-size:17px;letter-spacing:.08em}.brand-logo{display:block;width:148px;max-height:48px;object-fit:contain;object-position:left center}.brand:has(.brand-logo){display:flex;align-items:center}.back{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c6ccda}.back:hover,.contactlink:hover{color:var(--blue)}
     .hero{padding:100px 0 65px;max-width:850px}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);font-weight:700}
     h1,h2,h3{font-family:"Cinzel Decorative",serif;font-weight:400}h1{font-size:clamp(38px,6vw,70px);line-height:1.16;margin:18px 0 22px;letter-spacing:-.035em}
     .lead{font-size:17px;color:#c4cad6;max-width:680px}.muted{color:var(--muted)}
@@ -31,11 +32,28 @@
     .note{font-size:11px;color:#8994a8;margin:13px 0 0}.foot{border-top:1px solid var(--line);padding:28px 0 35px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#8f98aa;font-size:10px;letter-spacing:.1em}
     @media(max-width:700px){.hero{padding:70px 0 45px}.choices,.direct,.formsection,.two{grid-template-columns:1fr}.choices{margin-bottom:60px}.direct{margin-bottom:60px}.formsection{gap:20px;padding-bottom:65px}form{padding:22px}}
   </style>
+<style>
+.mailing-list-section{padding:clamp(3.5rem,7vw,6rem) 1.5rem;background:linear-gradient(135deg,rgba(16,35,67,.96),rgba(8,17,34,.98));border-top:1px solid rgba(100,160,255,.18);border-bottom:1px solid rgba(100,160,255,.18)}
+.mailing-list-inner{width:min(100%,760px);margin:0 auto;text-align:center}
+.mailing-list-eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#78aefb;margin-bottom:1rem}
+.mailing-list-title{font-family:'Cinzel Decorative',Georgia,serif;font-size:clamp(1.55rem,4vw,2.35rem);line-height:1.25;color:#fff;margin:0 0 1rem}
+.mailing-list-copy{max-width:590px;margin:0 auto 2rem;color:rgba(255,255,255,.76);line-height:1.8}
+.mailing-list-form{max-width:620px;margin:0 auto;text-align:left}
+</style>
+<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+.push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2895953');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
   <header class="wrap">
-    <a class="brand" href="index.html">MOSES EZE</a>
-    <a class="back" href="index.html">← Back to website</a>
+    <a class="brand" href="index.html" aria-label="Moses Eze home"><img class="brand-logo" src="assets/LOGO.jpeg" alt="Moses Eze"></a>
+    <a class="back" href="gallery.html">Gallery</a><a class="back" href="index.html">← Back to website</a>
   </header>
   <main class="wrap">
     <section class="hero">
@@ -94,7 +112,15 @@
       </form>
     </section>
   </main>
-  <footer class="wrap foot"><span>© <span id="year"></span> MOSES EZE / 3RD SPACE MEDIA</span><a href="index.html">BACK TO MOSES EZE ↗</a><span>GET IT RIGHT AT THE START.</span></footer>
+  <section class="mailing-list-section" aria-labelledby="mailing-list-title">
+  <div class="mailing-list-inner">
+    <div class="mailing-list-eyebrow">Stay connected</div>
+    <h2 class="mailing-list-title" id="mailing-list-title">STAY IN THE LOOP</h2>
+    <p class="mailing-list-copy">Music, stories, creative work and everything happening in the world of Moses Eze. Subscribe to receive updates directly from me.</p>
+    <div class="mailing-list-form"><div class="ml-embedded" data-form="Isv3CJ"></div></div>
+  </div>
+</section>
+<footer class="wrap foot"><span>© <span id="year"></span> MOSES EZE / 3RD SPACE MEDIA</span><a href="index.html">BACK TO MOSES EZE ↗</a><span>GET IT RIGHT AT THE START.</span></footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
     const params = new URLSearchParams(window.location.search);
