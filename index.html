@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1020">
   <meta name="description" content="Moses Eze — sound supervisor, music producer and sound educator. 3rd Space Media — sound and creative production for African media.">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" href="assets/Favicon.png"><link rel="apple-touch-icon" href="assets/Favicon.png">
 <title>Moses Eze — Sound, Music & Stories</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,15 +15,15 @@
     *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
     a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
     .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-    .brand{font-family:"Cinzel Decorative",serif;font-size:17px;letter-spacing:.08em}.navlinks{display:flex;gap:25px;color:#c6ccda;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+    .brand{font-family:"Cinzel Decorative",serif;font-size:17px;letter-spacing:.08em}.brand-logo{display:block;width:148px;max-height:48px;object-fit:contain;object-position:left center}.brand:has(.brand-logo){display:flex;align-items:center}.navlinks{display:flex;gap:25px;color:#c6ccda;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
     .navlinks a:hover,.textlink:hover{color:var(--blue)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px}
     .hero{min-height:680px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;padding:85px 0 90px}
     .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);font-weight:700}
     h1{font-family:"Cinzel Decorative",serif;font-size:clamp(43px,6vw,78px);line-height:1.12;font-weight:400;letter-spacing:-.04em;margin:22px 0}
-    .lead{font-size:18px;color:#c4cad6;max-width:590px}.sublead{font-size:14px;color:var(--muted);max-width:530px}
+    .lead{font-size:18px;color:#c4cad6;max-width:590px}.credential{display:flex;align-items:center;gap:11px;margin:18px 0 12px;color:#cbd6eb;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.credential img{width:48px;height:48px;object-fit:contain}.sublead{font-size:14px;color:var(--muted);max-width:530px}
     .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{padding:13px 19px;border:1px solid var(--line);font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;display:inline-block}
     .btn.primary{background:#e9eefb;color:#101522;border-color:#e9eefb}.btn:hover{border-color:var(--blue)}
-    .hero-art{height:500px;position:relative;background:linear-gradient(145deg,#25314a,#111827 52%,#080b12);overflow:hidden;border:1px solid var(--line)}
+    .hero-art{height:500px;position:relative;background:#111827;overflow:hidden;border:1px solid var(--line)}.hero-art img{width:100%;height:100%;object-fit:cover;object-position:center 28%;display:block}.hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.62),transparent 48%);z-index:1}.hero-art:after{z-index:2}
     .hero-art:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 68% 32%,rgba(124,166,255,.27),transparent 45%),linear-gradient(0deg,rgba(0,0,0,.75),transparent 55%)}
     .hero-art:after{content:"MOSES EZE";position:absolute;bottom:25px;left:25px;font-family:"Cinzel Decorative",serif;font-size:clamp(22px,3vw,38px);letter-spacing:.08em;color:rgba(255,255,255,.85)}
     .artnote{position:absolute;top:25px;right:25px;color:#c6d2ea;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
@@ -58,10 +58,10 @@
 </head>
 <body>
 <header class="wrap nav">
-  <a class="brand" href="#home">MOSES EZE</a>
+  <a class="brand" href="#home" aria-label="Moses Eze home"><img class="brand-logo" src="assets/LOGO.jpeg" alt="Moses Eze"></a>
   <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">MENU</button>
   <nav class="navlinks">
-    <a href="#about">About</a><a href="#music">Music</a><a href="#sound">Sound & Film</a><a href="#education">Education</a><a href="#studio">3rd Space</a><a href="contact.html">Contact</a>
+    <a href="#about">About</a><a href="#music">Music</a><a href="#sound">Sound & Film</a><a href="#education">Education</a><a href="#studio">3rd Space</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
   </nav>
 </header>
 <main>
@@ -69,11 +69,11 @@
     <div>
       <div class="eyebrow">Sound · Music · Stories</div>
       <h1>Crafting sound.<br>Shaping stories.</h1>
-      <p class="lead">I’m Moses Eze — Sound Supervisor, Music Producer and Sound Educator.</p>
+      <p class="lead">I’m Moses Eze — Sound Supervisor, Music Producer and Sound Educator.</p><div class="credential"><img src="assets/avid-certified-pro-tools-specialist%20badge.png" alt="Avid Certified Pro Tools Specialist badge"><span>Avid Certified Pro Tools Specialist</span></div>
       <p class="sublead">My life’s work is to elevate African media through world-class sound, and raise the next generation of sound professionals.</p>
       <div class="actions"><a class="btn primary" href="#sound">Explore my work</a><a class="btn" href="contact.html">Start a conversation</a></div>
     </div>
-    <div class="hero-art"><span class="artnote">Independent creative practice · Lagos / Worldwide</span></div>
+    <div class="hero-art"><img src="assets/Portrait%204.jpg" alt="Moses Eze performing with a guitar"><span class="artnote">Independent creative practice · Lagos / Worldwide</span></div>
   </section>
 
 
@@ -201,7 +201,7 @@
     <div class="contact"><div><div class="eyebrow" style="color:#425f9a">Enquiries & collaborations</div><h2>Let’s make something that matters.</h2><p>For music, film, production, training and creative partnerships.</p></div><a class="btn" href="contact.html">Contact Moses ↗</a></div>
   </section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> MOSES EZE / 3RD SPACE MEDIA</span><span><a href="https://www.instagram.com/themoseseze/" target="_blank" rel="noreferrer">INSTAGRAM</a> · <a href="https://facebook.com/themosesezee" target="_blank" rel="noreferrer">FACEBOOK</a> · <a href="https://x.com/themoseseze" target="_blank" rel="noreferrer">X</a> · <a href="https://www.linkedin.com/in/moses-eze-227446238/" target="_blank" rel="noreferrer">LINKEDIN</a> · <a href="https://www.imdb.com/name/nm15127972/" target="_blank" rel="noreferrer">IMDb</a></span><span>GET IT RIGHT AT THE START.</span></div></footer>
+<footer><div class="wrap foot"><span>© <span id="year"></span> MOSES EZE / 3RD SPACE MEDIA</span><span><a href="https://www.instagram.com/themoseseze/" target="_blank" rel="noreferrer">INSTAGRAM</a> · <a href="https://facebook.com/themosesezee" target="_blank" rel="noreferrer">FACEBOOK</a> · <a href="https://x.com/themoseseze" target="_blank" rel="noreferrer">X</a> · <a href="https://www.linkedin.com/in/moses-eze-227446238/" target="_blank" rel="noreferrer">LINKEDIN</a> · <a href="https://www.imdb.com/name/nm15127972/" target="_blank" rel="noreferrer">IMDb</a></span><span><a href="gallery.html">VIEW GALLERY ↗</a> · GET IT RIGHT AT THE START.</span></div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 document.querySelectorAll('.latest-cover[data-spotify]').forEach(async box=>{
