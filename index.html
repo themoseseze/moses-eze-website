@@ -54,7 +54,8 @@
     .latest-platform:hover{border-color:var(--blue);color:var(--blue)}
     @media(max-width:760px){.latest-card{grid-template-columns:1fr;padding:17px}.latest-cover{max-width:100%;aspect-ratio:1.15}.latest-actions{align-items:stretch}.latest-platform{flex:1;text-align:center}}
 
-  </style>
+  .gallery-preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gallery-preview-grid a{position:relative;aspect-ratio:4/3;overflow:hidden;border:1px solid var(--line);background:#111827}.gallery-preview-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.gallery-preview-grid a:hover img{transform:scale(1.04)}.gallery-preview-grid span{position:absolute;left:0;right:0;bottom:0;padding:28px 15px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:11px;letter-spacing:.12em;text-transform:uppercase}.gallery-preview-link{display:flex;justify-content:center;margin-top:25px}@media(max-width:760px){.gallery-preview-grid{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body>
 <header class="wrap nav">
@@ -136,7 +137,8 @@
     </div>
   </div></section>
 
-  <section class="section"><div class="wrap">
+  <section class="section gallery-preview"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">Beyond the work</div><h2>Moments in the journey</h2></div><p class="intro">A few glimpses of the person, the studio and the creative process behind the sound.</p></div><div class="gallery-preview-grid"><a href="gallery.html"><img src="assets/Portrait%201.jpg" alt="Moses Eze portrait" loading="lazy"><span>Portraits</span></a><a href="gallery.html"><img src="assets/Studio%201.jpg" alt="Moses Eze in the studio" loading="lazy"><span>In the Studio</span></a><a href="gallery.html"><img src="assets/Portrait%204.jpg" alt="Moses Eze performing" loading="lazy"><span>Creative moments</span></a></div><div class="gallery-preview-link"><a class="btn" href="gallery.html">Explore the gallery ↗</a></div></div></section>
+<section class="section"><div class="wrap">
     <div class="sectionhead"><div><div class="eyebrow">Selected experience</div><h2>Selected credits</h2></div><p class="intro">A growing selection of work across film, television and music. Project-specific credits and collaborators will be added as the portfolio is curated.</p></div>
     <div class="credits-shell">
       <div class="credits" id="creditsTrack" aria-label="Selected credits carousel">
