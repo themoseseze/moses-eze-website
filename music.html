@@ -94,7 +94,8 @@ groups.forEach(group=>{
  root.appendChild(section);
 });
 // Spotify's public oEmbed response supplies the release artwork; the card retains a title fallback if unavailable.
-document.querySelectorAll('[data-spotify]').forEach(async box=>{\n if(!box.dataset.spotify)return;
+document.querySelectorAll('[data-spotify]').forEach(async box=>{
+ if(!box.dataset.spotify)return;
  try{const response=await fetch('https://open.spotify.com/oembed?url='+encodeURIComponent(box.dataset.spotify));if(!response.ok)throw new Error('Artwork unavailable');const data=await response.json();if(data.thumbnail_url){const img=document.createElement('img');img.src=data.thumbnail_url;img.alt='Spotify artwork';img.loading='lazy';img.referrerPolicy='no-referrer';box.replaceChildren(img)}}
  catch(error){/* Keep the designed fallback artwork. */}
 });
