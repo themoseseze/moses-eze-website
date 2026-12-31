@@ -32,8 +32,8 @@ async function findReleaseArtwork(card){
   try{const r=await fetch('https://open.spotify.com/oembed?url='+encodeURIComponent(spotify.href));if(r.ok){const d=await r.json();if(d.thumbnail_url)return d.thumbnail_url}}catch(e){}
  }
  if(apple){
-  const id=apple.href.match(/(?:\\/|id=)(\\d{8,})(?:[/?&]|$)/);
-  if(id){try{const r=await fetch('https://itunes.apple.com/lookup?id='+id[1]);if(r.ok){const d=await r.json();const u=d.results?.find(x=>x.artworkUrl100)?.artworkUrl100;if(u)return u.replace(/\\d+x\\d+bb\\./,'600x600bb.')}}catch(e){}}
+  const id=apple.href.match(/(?:\/|id=)(\d{8,})(?:[/?&]|$)/);
+  if(id){try{const r=await fetch('https://itunes.apple.com/lookup?id='+id[1]);if(r.ok){const d=await r.json();const u=d.results?.find(x=>x.artworkUrl100)?.artworkUrl100;if(u)return u.replace(/\d+x\d+bb\./,'600x600bb.')}}catch(e){}}
  }
  if(youtube){
   const id=new URL(youtube.href).searchParams.get('v');
